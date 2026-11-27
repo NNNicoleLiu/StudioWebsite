@@ -350,8 +350,7 @@ h3 {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 0;
-  padding: clamp(20px, 4vw, 40px);
+  padding: 40px;
   background: #faf3e3;
 }
 .game-artwork:after {
@@ -359,8 +358,7 @@ h3 {
 }
 .game-artwork img {
   display: block;
-  width: 80%;
-  max-width: 360px;
+  width: min(100%, 360px);
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
@@ -1356,9 +1354,6 @@ h3 {
   .game-visual {
     min-height: 340px;
   }
-  .game-visual.game-artwork {
-    min-height: 0;
-  }
   .tomato-a {
     bottom: 130px;
   }
@@ -1490,9 +1485,6 @@ h3 {
   }
   .game-visual {
     min-height: 280px;
-  }
-  .game-visual.game-artwork {
-    min-height: 0;
   }
   .game-visual p b {
     font-size: 41px;
