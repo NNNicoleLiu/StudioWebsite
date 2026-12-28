@@ -1039,6 +1039,13 @@ h3 {
   font-size: 16px;
   line-height: 1.6;
 }
+.contact-email-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
 .email-link {
   display: inline-flex;
   gap: 11px;
@@ -1046,13 +1053,68 @@ h3 {
   color: #fff5e9;
   font-size: clamp(20px, 3vw, 35px);
   font-family: "Varela Round", "Quicksand", Arial, Helvetica, sans-serif;
-  margin-top: 26px;
   border-bottom: 1px solid #e1b080;
   padding-bottom: 6px;
 }
 .email-link span {
   color: var(--apricot);
   font-size: 22px;
+}
+.copy-email {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border: 1px solid #e1b080;
+  border-radius: 10px;
+  background: transparent;
+  color: #fff5e9;
+  cursor: pointer;
+  margin-left: 10px;
+}
+.copy-email:hover {
+  background: #ffffff1a;
+}
+.copy-email:focus-visible {
+  outline: 3px solid var(--apricot);
+  outline-offset: 4px;
+}
+.copy-email svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.copy-email-status {
+  color: #fff5e9;
+  font-size: 13px;
+}
+.contact-social {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+.contact-social-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #e60023;
+}
+.contact-social-icon img {
+  width: 25px;
+  height: 25px;
+  filter: brightness(0) invert(1);
+}
+.contact-social-icon:focus-visible {
+  outline: 3px solid var(--apricot);
+  outline-offset: 4px;
 }
 .location {
   margin-top: 32px;

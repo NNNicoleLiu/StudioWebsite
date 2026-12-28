@@ -22,6 +22,7 @@
         <nav class="desktop-nav" aria-label="Main navigation">
           <a href="#home">Home</a>
           <a href="#games">Games</a>
+          <a href="https://littlepebble.mahuagamestudio.com/">LittlePebble</a>
           <a href="#about">About us</a>
           <a href="#contact">Contact us</a>
         </nav>
@@ -34,6 +35,7 @@
             <a href="#home">Home</a>
             <a href="#games">Games</a>
             <a href="#about">About us</a>
+            <a href="https://littlepebble.mahuagamestudio.com/">LittlePebble</a>
             <a href="#contact">Contact us</a>
           </nav>
         </details>
@@ -75,7 +77,10 @@
         </div>
         <article class="game-card">
           <div class="game-visual game-artwork">
-            <img src="./public/mias-jianbing-stand.png" alt="Mia’s Jianbing Stand artwork showing a poodle chef at a street food stand" />
+            <img
+              src="./public/mias-jianbing-stand.png"
+              alt="Mia’s Jianbing Stand artwork showing a poodle chef at a street food stand"
+            />
           </div>
           <div class="game-copy">
             <div class="status"><span></span> Available now</div>
@@ -88,8 +93,14 @@
               running as the orders roll in.
             </p>
             <p class="game-modes">Play your way: Casual · Survival · Battle</p>
-            <div class="platforms"><span>iPhone</span><span>iPad</span><span>Mac</span></div>
-            <a class="button game-download" href="https://apps.apple.com/us/app/mias-jianbing-stand/id6762581865">Download on the App Store <span>↗</span></a>
+            <div class="platforms">
+              <span>iPhone</span><span>iPad</span><span>Mac</span>
+            </div>
+            <a
+              class="button game-download"
+              href="https://apps.apple.com/us/app/mias-jianbing-stand/id6762581865"
+              >Download on the App Store <span>↗</span></a
+            >
           </div>
         </article>
       </section>
@@ -247,11 +258,52 @@
           <p class="eyebrow light"><span></span> Contact us</p>
           <p>
             For player support, bug reports, feedback, business, or general
-            enquiries, drop our studio a line.
+            enquiries, email us or connect with us on YouTube and RedNote.
           </p>
-          <a class="email-link" href="mailto:info@mahuagamestudio.com"
-            >info@mahuagamestudio.com <span>↗</span></a
-          >
+          <div class="contact-email-row">
+            <a class="email-link" href="mailto:info@mahuagamestudio.com"
+              >info@mahuagamestudio.com</a
+            >
+            <button
+              class="copy-email"
+              type="button"
+              aria-label="Copy email address"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="11" height="12" rx="2" />
+                <path
+                  d="M16 8V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"
+                />
+              </svg>
+            </button>
+            <span
+              class="copy-email-status"
+              role="status"
+              aria-live="polite"
+            ></span>
+          </div>
+          <div class="contact-social" aria-label="Social media">
+            <a
+              class="contact-social-icon"
+              href="https://www.youtube.com/@MahuaGameStudio"
+              aria-label="YouTube"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/youtube.svg"
+                alt=""
+              />
+            </a>
+            <a
+              class="contact-social-icon"
+              href="https://xhslink.com/m/5AJT96otwAY"
+              aria-label="RedNote (小红书)"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/xiaohongshu.svg"
+                alt=""
+              />
+            </a>
+          </div>
           <p class="location">
             Mahua Game Studio &nbsp;·&nbsp; Brisbane, Queensland, Australia
           </p>
@@ -293,5 +345,18 @@
         >
       </footer>
     </main>
+    <script>
+      const copyEmailButton = document.querySelector(".copy-email");
+      const copyEmailStatus = document.querySelector(".copy-email-status");
+      copyEmailButton.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("info@mahuagamestudio.com");
+          copyEmailStatus.textContent = "Email address copied successfully!";
+        } catch {
+          copyEmailStatus.textContent =
+            "Couldn’t copy. Please select the email address.";
+        }
+      });
+    </script>
   </body>
 </html>
